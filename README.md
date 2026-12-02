@@ -91,7 +91,7 @@ All API endpoints are versioned under the `/api/v1` namespace. For full API docu
 
 ## 📄 Standardized API Response Format
 
-All API endpoints return data wrapped in a uniform JSON structure:
+All API endpoints return data wrapped in a uniform JSON structure (**example**):
 
 ```json
 {
@@ -105,3 +105,20 @@ All API endpoints return data wrapped in a uniform JSON structure:
         "totalElements": 30
     }
 }
+```
+
+## 🚦 How To Run the Project
+To run the project in your local environment, you must have :
+
+### Prerequisites
+- Java (JDK 17 or 21)
+- Docker
+- Git
+
+#### 1. Clone the Repository
+#### 2. Open Terminal at Where You Open the Repository
+#### 3. Start and Run the Docker:
+```bash 
+docker compose up -d
+```
+#### 4. Run the Project
