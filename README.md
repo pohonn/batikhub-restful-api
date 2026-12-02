@@ -16,7 +16,7 @@ This repository represents the decoupled backend API servic of the Batik Hub eco
 ### 🛠️ Architecture & Key Engineering Highlights
 - **Decoupled Architecture:** Utilizes `@RestController` returning standardized JSON payloads (`ResponseEntity<T>`).
 - **Data Transfer Objects (DTOs):** Encapsulates payload schemas and leverages `Jakarta Validation` to sanitize incoming data without exposing internal JPA `@Entity` structures.
-- **Custom JPA Repositories:** Reuses core data access logic for real-time sales aggregation (`jumlahOmset`) and dynamic inventory management (`reduceStock`).
+- **Custom JPA Repositories:** Reuses core data access logic for sales aggregation (`jumlahOmset`) and dynamic inventory management (`reduceStock`).
 - **Centralized Exception Handling:** Mapped global exception handlers via `@RestControllerAdvice` to ensure uniform JSON error schemas across all routes.
 - **RDBMS Normalization:** Strict relational integrity powered by PostgreSQL.
 
